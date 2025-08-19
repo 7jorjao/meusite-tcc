@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <title>Contato</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+    <link rel="stylesheet" href="style_personalizado.css">
+    
+    <style>
+        body {
+            font-family: "Public Sans", "Noto Sans", sans-serif;
+            background-color: #f9fbfa;
+        }
+        
+        .navbar-brand svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .btn-contact {
+            background-color: #e9f1ed;
+            border: none;
+            color: #101915;
+        }
+        
+        .btn-contact:hover {
+            background-color: #d3e4dc;
+            color: #101915;
+        }
+        
+        .main-content {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        .footer-social {
+            color: #578e74;
+        }
+        
+        .footer-social:hover {
+            color: #4a7a66;
+            text-decoration: none;
+        }
+        
+        .contact-form {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .social-icon-card {
+            transition: all 0.3s ease;
+            border: none;
+            background: #f8f9fa;
+        }
+        
+        .social-icon-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            background: #e9f1ed;
+        }
+        
+        .form-control:focus {
+            border-color: #bdeed6;
+            box-shadow: 0 0 0 0.2rem rgba(189, 238, 214, 0.25);
+        }
+        
+        .btn-submit {
+            background-color: #bdeed6;
+            border: none;
+            color: #101915;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            background-color: #a8e2c4;
+            color: #101915;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(189, 238, 214, 0.4);
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, #e9f1ed 0%, #bdeed6 100%);
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="paginainicial.html">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2">
+                    <path
+                        d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                        fill="currentColor"
+                    />
+                </svg>
+                <span class="fw-bold">Corpo Livre</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="conscientizacao.html">Informações</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="emagrecimento.html">Nutrição</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">Suporte</a>
+                    </li>
+                </ul>
+                
+                <button class="btn btn-contact rounded-pill px-4">
+                    <span>Contato</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <div class="row">
+            <div class="col-12">
+                <!-- Header Section -->
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bold text-dark mb-3">Entre em contato</h1>
+                    <p class="lead text-muted">
+                        Se você tiver alguma dúvida ou precisar de suporte adicional, entre em contato conosco. Estamos aqui para ajudar.
+                    </p>
+                </div>
+
+                <div class="row g-5">
+                    <!-- Contact Form -->
+                    <div class="col-lg-8">
+                        <div class="contact-form p-4">
+                            <h3 class="h4 fw-bold mb-4 text-primary">
+                                <i class="bi bi-envelope me-2"></i>
+                                Envie sua mensagem
+                            </h3>
+                            
+                            <form id="contactForm" novalidate>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label fw-semibold">Seu nome *</label>
+                                    <input type="text" class="form-control form-control-lg" id="name" name="name" required>
+                                    <div class="invalid-feedback">
+                                        Por favor, informe seu nome.
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label fw-semibold">Seu e-mail *</label>
+                                    <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                                    <div class="invalid-feedback">
+                                        Por favor, informe um e-mail válido.
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label fw-semibold">Assunto</label>
+                                    <select class="form-select form-select-lg" id="subject" name="subject">
+                                        <option value="">Selecione um assunto</option>
+                                        <option value="duvida">Dúvida geral</option>
+                                        <option value="suporte">Suporte técnico</option>
+                                        <option value="sugestao">Sugestão</option>
+                                        <option value="parceria">Parceria</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="message" class="form-label fw-semibold">Sua mensagem *</label>
+                                    <textarea class="form-control" id="message" name="message" rows="5" required 
+                                              placeholder="Descreva sua dúvida ou mensagem aqui..."></textarea>
+                                    <div class="invalid-feedback">
+                                        Por favor, escreva sua mensagem.
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            Quero receber novidades por e-mail
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-submit">
+                                    <i class="bi bi-send me-2"></i>
+                                    Enviar Mensagem
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-lg-4">
+                        <div class="contact-info p-4 h-100">
+                            <h3 class="h5 fw-bold mb-4 text-dark">
+                                <i class="bi bi-info-circle me-2"></i>
+                                Outras formas de contato
+                            </h3>
+                            
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-envelope-fill text-primary me-3 fs-5"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">E-mail</h6>
+                                        <p class="mb-0 text-muted">contato@corpolivre.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-telephone-fill text-primary me-3 fs-5"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Telefone</h6>
+                                        <p class="mb-0 text-muted">(11) 9999-9999</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-clock-fill text-primary me-3 fs-5"></i>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Horário de atendimento</h6>
+                                        <p class="mb-0 text-muted">Segunda a sexta, 9h às 18h</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h6 class="fw-bold mb-3">Siga-nos nas redes sociais:</h6>
+                            
+                            <div class="row g-2">
+                                <div class="col-4">
+                                    <div class="card social-icon-card text-center p-3">
+                                        <i class="bi bi-instagram text-primary fs-4 mb-2"></i>
+                                        <p class="small fw-semibold mb-0">Instagram</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="card social-icon-card text-center p-3">
+                                        <i class="bi bi-twitter text-primary fs-4 mb-2"></i>
+                                        <p class="small fw-semibold mb-0">Twitter</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="card social-icon-card text-center p-3">
+                                        <i class="bi bi-facebook text-primary fs-4 mb-2"></i>
+                                        <p class="small fw-semibold mb-0">Facebook</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-success" id="successModalLabel">
+                        <i class="bi bi-check-circle-fill me-2"></i>
+                        Mensagem Enviada!
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Sua mensagem foi enviada com sucesso! Entraremos em contato em breve.</p>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light py-5 mt-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+                        <a href="#" class="footer-social text-decoration-none">Facebook</a>
+                        <a href="#" class="footer-social text-decoration-none">Instagram</a>
+                        <a href="#" class="footer-social text-decoration-none">Twitter</a>
+                    </div>
+                    
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-facebook fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-instagram fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                    </div>
+                    
+                    <p class="footer-social mb-0">© 2024 Corpo Livre. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script_personalizado.js"></script>
+</body>
+</html>
+

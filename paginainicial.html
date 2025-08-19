@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <title>Página Inicial - Corpo Livre</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+    <link rel="stylesheet" href="style_personalizado.css">
+    
+    <style>
+        body {
+            font-family: "Public Sans", "Noto Sans", sans-serif;
+            background-color: #f9fbfa;
+        }
+        
+        .navbar-brand svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .btn-search {
+            background-color: #e9f1ed;
+            border: none;
+            color: #101915;
+        }
+        
+        .btn-search:hover {
+            background-color: #d3e4dc;
+            color: #101915;
+        }
+        
+        .footer-social {
+            color: #578e74;
+        }
+        
+        .footer-social:hover {
+            color: #4a7a66;
+            text-decoration: none;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), 
+                        url('https://lh3.googleusercontent.com/aida-public/AB6AXuAq8PIid4En8r5UG0ec4vNbPRvHe69qus_WM7SMpRP6zZJhIe5XgD2qY5sQ-WfTvOTS2_3iDTyf2mPvoHMIygUK6FGWpGcUxifeN9p2fEgSYZIHJRLpNjnklLoM44rT3lDlI6IQfx0OxVpOb9PoMnMy8awxGNylJWb1ANsZahbEkCaKVp1jP-kN9h3kgY2kXGM9Qo9hyx-PInjVs2eS7rK280v1DlQTqA4tfHD3i5zBpqGLY7dSwLv8Fq-4EDVpZy1OC4lfUMdODpEe');
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+        
+        .hero-content {
+            text-align: center;
+            color: white;
+        }
+        
+        .btn-explore {
+            background-color: #bdeed6;
+            border: none;
+            color: #101915;
+            font-weight: bold;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-explore:hover {
+            background-color: #a8e2c4;
+            color: #101915;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(189, 238, 214, 0.4);
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #bdeed6, #e9f1ed);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        
+        .welcome-section {
+            background: linear-gradient(135deg, #e9f1ed 0%, #bdeed6 100%);
+            border-radius: 15px;
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+        }
+        
+        .stats-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .stats-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .stats-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #578e74;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #101915 0%, #2d3e35 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        
+        .btn-cta {
+            background-color: #bdeed6;
+            border: none;
+            color: #101915;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 25px;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-cta:hover {
+            background-color: #a8e2c4;
+            color: #101915;
+            transform: translateY(-2px);
+        }
+        
+        .btn-cta-outline {
+            border: 2px solid #bdeed6;
+            color: #bdeed6;
+            background: transparent;
+            font-weight: bold;
+            padding: 10px 28px;
+            border-radius: 25px;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-cta-outline:hover {
+            background-color: #bdeed6;
+            color: #101915;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="paginainicial.html">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2">
+                    <path
+                        d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                        fill="currentColor"
+                    />
+                </svg>
+                <span class="fw-bold">Corpo Livre</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="conscientizacao.html">Conscientização</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="emagrecimento.html">Nutrição</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">Psicologia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="entraremcontato.html">Contato</a>
+                    </li>
+                </ul>
+                
+                <button class="btn btn-search rounded-pill" id="searchBtn">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <div class="container mt-4">
+        <div class="welcome-section text-center">
+            <div class="row align-items-center">
+                <div class="col-md-8 mx-auto">
+                    <h2 class="display-6 fw-bold text-dark mb-3">Você é Valioso</h2>
+                    <p class="lead text-muted">
+                        Bem-vindo ao Corpo Livre, um espaço dedicado à aceitação corporal e ao combate à gordofobia.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="container">
+        <div class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="display-3 fw-bold mb-4">Liberte-se dos Padrões</h1>
+                    <p class="lead mb-5 fs-4">
+                        Descubra um espaço seguro e informativo para combater a gordofobia e promover a aceitação corporal. 
+                        Explore notícias, dicas de nutrição, suporte psicológico e recursos para uma vida mais saudável e feliz.
+                    </p>
+                    <button class="btn btn-explore" onclick="exploreContent()">
+                        <i class="bi bi-compass me-2"></i>
+                        Explore
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="container my-5">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold text-dark mb-3">Nossos Recursos</h2>
+            <p class="lead text-muted">Conheça as principais seções do nosso site</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Feature 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card feature-card h-100 text-center p-4">
+                    <div class="feature-icon">
+                        <i class="bi bi-newspaper fs-1 text-primary"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Notícias</h5>
+                    <p class="text-muted mb-4">Fique por dentro das últimas novidades sobre aceitação corporal e direitos.</p>
+                    <a href="noticias.html" class="btn btn-outline-primary btn-sm">
+                        <i class="bi bi-arrow-right me-1"></i>Acessar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card feature-card h-100 text-center p-4">
+                    <div class="feature-icon">
+                        <i class="bi bi-lightbulb fs-1 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Conscientização</h5>
+                    <p class="text-muted mb-4">Aprenda sobre gordofobia, seus impactos e como combatê-la no dia a dia.</p>
+                    <a href="conscientizacao.html" class="btn btn-outline-primary btn-sm">
+                        <i class="bi bi-arrow-right me-1"></i>Acessar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card feature-card h-100 text-center p-4">
+                    <div class="feature-icon">
+                        <i class="bi bi-apple fs-1 text-success"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Nutrição</h5>
+                    <p class="text-muted mb-4">Dicas de alimentação saudável e receitas nutritivas para o bem-estar.</p>
+                    <a href="emagrecimento.html" class="btn btn-outline-primary btn-sm">
+                        <i class="bi bi-arrow-right me-1"></i>Acessar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card feature-card h-100 text-center p-4">
+                    <div class="feature-icon">
+                        <i class="bi bi-heart fs-1 text-danger"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Suporte</h5>
+                    <p class="text-muted mb-4">Apoio psicológico e recursos para fortalecer sua autoestima e bem-estar mental.</p>
+                    <a href="suporte.html" class="btn btn-outline-primary btn-sm">
+                        <i class="bi bi-arrow-right me-1"></i>Acessar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="stats-card">
+                    <div class="stats-number" data-counter="1000">0</div>
+                    <h6 class="fw-bold">Pessoas Impactadas</h6>
+                    <p class="text-muted small mb-0">Vidas transformadas através da conscientização</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stats-card">
+                    <div class="stats-number" data-counter="50">0</div>
+                    <h6 class="fw-bold">Artigos Publicados</h6>
+                    <p class="text-muted small mb-0">Conteúdo educativo e informativo</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stats-card">
+                    <div class="stats-number" data-counter="24">0</div>
+                    <h6 class="fw-bold">Suporte 24/7</h6>
+                    <p class="text-muted small mb-0">Apoio contínuo para nossa comunidade</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action Section -->
+    <div class="container">
+        <div class="cta-section">
+            <h2 class="display-6 fw-bold mb-4">Junte-se ao Movimento</h2>
+            <p class="lead mb-5">
+                Faça parte de uma comunidade que valoriza a diversidade corporal e promove a aceitação. 
+                Juntos, podemos construir um mundo mais inclusivo e respeitoso.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button class="btn btn-cta" onclick="joinCommunity()">
+                    <i class="bi bi-people me-2"></i>
+                    Participar da Comunidade
+                </button>
+                <button class="btn btn-cta-outline" onclick="learnMore()">
+                    <i class="bi bi-book me-2"></i>
+                    Saiba Mais
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light py-5 mt-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+                        <a href="#" class="footer-social text-decoration-none">Facebook</a>
+                        <a href="#" class="footer-social text-decoration-none">Instagram</a>
+                        <a href="#" class="footer-social text-decoration-none">Twitter</a>
+                    </div>
+                    
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-facebook fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-instagram fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                    </div>
+                    
+                    <p class="footer-social mb-0">© 2024 Corpo Livre. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script_personalizado.js"></script>
+</body>
+</html>
+

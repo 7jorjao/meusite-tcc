@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <title>Sugestões Para Emagrecer</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+    <link rel="stylesheet" href="style_personalizado.css">
+    
+    <style>
+        body {
+            font-family: "Public Sans", "Noto Sans", sans-serif;
+            background-color: #f9fbfa;
+        }
+        
+        .navbar-brand svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .btn-search {
+            background-color: #e9f1ed;
+            border: none;
+            color: #101915;
+        }
+        
+        .btn-search:hover {
+            background-color: #d3e4dc;
+            color: #101915;
+        }
+        
+        .main-content {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        .footer-social {
+            color: #578e74;
+        }
+        
+        .footer-social:hover {
+            color: #4a7a66;
+            text-decoration: none;
+        }
+        
+        .recipe-card {
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .recipe-image {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 0.375rem;
+        }
+        
+        .badge-recipe {
+            background-color: #578e74;
+        }
+        
+        .profile-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="paginainicial.html">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor"></path>
+                </svg>
+                <span class="fw-bold">Corpo em Equilíbrio</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="conscientizacao.html">Informações</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="emagrecimento.html">Nutrição</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suporte.html">Suporte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="entraremcontato.html">Contato</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex gap-2">
+                    <button class="btn btn-search rounded-pill" id="searchBtn">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDjMhufCJqok3JDqUCYAl2KDvu4N_9kiT45tVwUbxwjHRhx0rPLGcfmr5V8Ll-NV7U9G6hYpfqVLL3WNasT_3VxnKFIiuaeuNCkYOrPk8WMQCPl19XJbLoejYcf8WjAk6X0QjqurcJj_BT_pzwxN57C3sUQ1TshFxGRSb23Ob4DhHCsJ_L-gyHSJK2H0qoQh1b2ciKxKaiQaHJJWn17cKfF_fbi944S9zGBE8l4rKkZ5oy-RP4i4YQHj4MiGlCHq8R485GjDa8WSSs" 
+                         alt="Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <div class="row">
+            <div class="col-12">
+                <!-- Header Section -->
+                <div class="mb-5">
+                    <h1 class="display-5 fw-bold text-dark mb-3">Nutrição para um Corpo Saudável</h1>
+                    <p class="lead text-muted">
+                        Descubra dicas e recomendações para uma perda de peso saudável, informações sobre alimentação balanceada e sugestões de receitas nutritivas.
+                    </p>
+                </div>
+
+                <!-- Recommendations Section -->
+                <div class="card border-0 shadow-sm mb-5">
+                    <div class="card-body p-4">
+                        <h2 class="h4 fw-bold mb-3 text-primary">
+                            <i class="bi bi-heart-pulse me-2"></i>
+                            Recomendações para Perda de Peso Saudável
+                        </h2>
+                        <p>
+                            Para uma perda de peso saudável, é essencial focar em mudanças de hábitos sustentáveis. Evite dietas restritivas e foque em uma alimentação equilibrada e atividade
+                            física regular. Consulte um nutricionista para um plano personalizado.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Balanced Diet Section -->
+                <div class="card border-0 shadow-sm mb-5">
+                    <div class="card-body p-4">
+                        <h2 class="h4 fw-bold mb-3 text-primary">
+                            <i class="bi bi-apple me-2"></i>
+                            Alimentação Balanceada
+                        </h2>
+                        <p>
+                            Uma alimentação balanceada inclui todos os grupos alimentares: carboidratos, proteínas, gorduras saudáveis, vitaminas e minerais. Priorize alimentos naturais como
+                            frutas, vegetais, grãos integrais e proteínas magras.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Recipes Section -->
+                <div class="mb-4">
+                    <h2 class="h4 fw-bold mb-4 text-primary">
+                        <i class="bi bi-journal-bookmark me-2"></i>
+                        Sugestões de Receitas Nutritivas
+                    </h2>
+                </div>
+
+                <!-- Recipe Cards -->
+                <div class="row g-4">
+                    <!-- Recipe 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card recipe-card h-100">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkOc-l0FEyhGC4o-1quSSccfZiQpnVGDAVgI2zjU4hdY70jqoTCyd4XmWlTCB_tmvjvZb379fzOnm8RdPUJlkTEY19wjHB1qWv_feLOton61955SLwR0tjX20UJbRE1Tdw0J-guz6hEgFmMzUeo5GVUDdfLKhE45xjFstNODQfNkIJ82WX9rIb0IYt8YoBggagnfOwnB5ZBSkBKhdkDnb5jBO2E0WncNvXJD6sC_dcbqXqZRLJHVg302W3NToGn93DWzY1v_dcoE5d" 
+                                 class="card-img-top recipe-image" alt="Salada de Quinoa">
+                            <div class="card-body">
+                                <span class="badge badge-recipe mb-2">Receita</span>
+                                <h5 class="card-title fw-bold">Salada de Quinoa com Legumes</h5>
+                                <p class="card-text text-muted">
+                                    Uma salada refrescante e nutritiva com quinoa, pepino, tomate, pimentão e um molho leve de limão e azeite.
+                                </p>
+                                <button class="btn btn-outline-primary btn-sm" onclick="showRecipeDetails('quinoa')">
+                                    <i class="bi bi-eye me-1"></i>Ver Receita
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card recipe-card h-100">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcXMaCZPr4CFk7Ccu5FbWuiq6VoCpIXrRCREe8kYxXM25F2G4dppCV0NeTDzDA69nJmHqCctweC7A4f5eR7tZy8ln1zrIROsVPhTYQb0NzK0AdpOqOl0sjLdCMTd9dzi5jn_ba__leSTguvQIgk-EK4E_q4Aj1olf_ahCz-cZ8uNxQ5C0RZg1qgDwnymfe9i5OwGk93a1vTlSetFk4QbrAHUWStQDC8po3yvjKDRcRGHDGaFA7jMUWwtp-de68g91ZDAjA1lHfqGpJ" 
+                                 class="card-img-top recipe-image" alt="Frango Grelhado">
+                            <div class="card-body">
+                                <span class="badge badge-recipe mb-2">Receita</span>
+                                <h5 class="card-title fw-bold">Frango Grelhado com Batata Doce</h5>
+                                <p class="card-text text-muted">
+                                    Um prato rico em proteínas e carboidratos complexos, ideal para uma refeição pós-treino.
+                                </p>
+                                <button class="btn btn-outline-primary btn-sm" onclick="showRecipeDetails('frango')">
+                                    <i class="bi bi-eye me-1"></i>Ver Receita
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recipe 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card recipe-card h-100">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU9V7vizPM-HNKrGcETOgIPMFx48c4Od69VaZvRDB5vNgstDsavnkwfo72mfAgRydQsNq-_rmY_G-NBJUE1Du299yScvFfrzMT1y_NbvNmogwMsh14aIBQKHQJx77M1MzaqanAZTzTjem3XkuELFQgTYB67x1DLA0-0px0xbvIP9I_cUdGm0131VX-XLRjV6Azgi6dhUrbWTEeWYN9kNqzj6xRRiKLrely6XqP7Lpn7mdip2SPjgaU_qxvCzSpmI-WAP651L859sUb" 
+                                 class="card-img-top recipe-image" alt="Sopa de Lentilha">
+                            <div class="card-body">
+                                <span class="badge badge-recipe mb-2">Receita</span>
+                                <h5 class="card-title fw-bold">Sopa de Lentilha</h5>
+                                <p class="card-text text-muted">
+                                    Uma sopa reconfortante e nutritiva, rica em fibras e proteínas vegetais.
+                                </p>
+                                <button class="btn btn-outline-primary btn-sm" onclick="showRecipeDetails('lentilha')">
+                                    <i class="bi bi-eye me-1"></i>Ver Receita
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tips Section -->
+                <div class="card border-0 shadow-sm mt-5">
+                    <div class="card-body p-4">
+                        <h3 class="h5 fw-bold mb-3 text-primary">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            Dicas Importantes
+                        </h3>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-start">
+                                    <i class="bi bi-droplet text-info me-3 fs-4"></i>
+                                    <div>
+                                        <h6 class="fw-bold">Hidratação</h6>
+                                        <p class="mb-0 small">Beba pelo menos 2 litros de água por dia</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-start">
+                                    <i class="bi bi-clock text-warning me-3 fs-4"></i>
+                                    <div>
+                                        <h6 class="fw-bold">Horários Regulares</h6>
+                                        <p class="mb-0 small">Mantenha horários fixos para as refeições</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light py-5 mt-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+                        <a href="#" class="footer-social text-decoration-none">Página do Facebook</a>
+                        <a href="#" class="footer-social text-decoration-none">Página do Instagram</a>
+                        <a href="#" class="footer-social text-decoration-none">Página do Twitter</a>
+                    </div>
+                    
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-facebook fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-instagram fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                    </div>
+                    
+                    <p class="footer-social mb-0">© 2024 Corpo em Equilíbrio. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script_personalizado.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <title>Suporte Psicológico</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+    <link rel="stylesheet" href="style_personalizado.css">
+    
+    <style>
+        body {
+            font-family: "Public Sans", "Noto Sans", sans-serif;
+            background-color: #f9fbfa;
+        }
+        
+        .navbar-brand svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .btn-search {
+            background-color: #e9f1ed;
+            border: none;
+            color: #101915;
+        }
+        
+        .btn-search:hover {
+            background-color: #d3e4dc;
+            color: #101915;
+        }
+        
+        .main-content {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        .footer-social {
+            color: #578e74;
+        }
+        
+        .footer-social:hover {
+            color: #4a7a66;
+            text-decoration: none;
+        }
+        
+        .support-card {
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+        
+        .support-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .profile-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .tip-item {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .tip-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .tip-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #bdeed6, #e9f1ed);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+        }
+        
+        .emergency-card {
+            background: linear-gradient(135deg, #dc3545, #c82333);
+            color: white;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .btn-emergency {
+            background-color: white;
+            color: #dc3545;
+            border: none;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-emergency:hover {
+            background-color: #f8f9fa;
+            color: #dc3545;
+            transform: translateY(-2px);
+        }
+        
+        .progress-tracker {
+            background: linear-gradient(135deg, #e9f1ed 0%, #bdeed6 100%);
+            border-radius: 15px;
+            padding: 2rem;
+        }
+        
+        .mood-tracker {
+            display: flex;
+            justify-content: space-around;
+            margin: 1rem 0;
+        }
+        
+        .mood-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            background: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .mood-btn:hover, .mood-btn.active {
+            border-color: #578e74;
+            transform: scale(1.1);
+        }
+        
+        .resource-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .resource-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #bdeed6, #e9f1ed);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="paginainicial.html">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2">
+                    <path
+                        d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                        fill="currentColor"
+                    />
+                </svg>
+                <span class="fw-bold">Corpo Livre</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="conscientizacao.html">Informações</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="emagrecimento.html">Nutrição</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="suporte.html">Psicologia</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="entraremcontato.html">Contato</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex gap-2">
+                    <button class="btn btn-search rounded-pill" id="searchBtn">
+                        <i class="bi bi-search"></i>
+                    </button>
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsWKsm2cE-VmZcyRkU9NARijaKaJtNJADj0c3gCUgBMNufcarmX0EjX4-Exa-igZ4bpHhFvQpxgYmmZWxA6nAL8htAVysi63FRHRz31Frr416USzNDOqxDE3G_RygmYGoBvp5aYwTXmxGtiqPvAzHw1ibyH3E2_4zrzNnDgNh0Gh2V-jsg97UnTuGtvdgPywhjCAaRV2bUVdsdqC6AdWAcGkKUuXnbB_M_sJwPClE5-g_C1Hsu5KiONn4yQGUUbX8wnwWp2hpS6KPZ" 
+                         alt="Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <div class="row">
+            <div class="col-12">
+                <!-- Header Section -->
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bold text-dark mb-3">
+                        <i class="bi bi-heart-pulse text-primary me-3"></i>
+                        Suporte Psicológico
+                    </h1>
+                    <p class="lead text-muted">
+                        A gordofobia pode ter um impacto significativo na saúde mental. Se você está lutando com questões relacionadas ao peso, imagem corporal ou discriminação, saiba que
+                        não está sozinho. Oferecemos suporte e recursos para ajudá-lo a fortalecer sua saúde mental e bem-estar emocional.
+                    </p>
+                </div>
+
+                <!-- Emergency Support -->
+                <div class="emergency-card">
+                    <h3 class="h4 fw-bold mb-3">
+                        <i class="bi bi-telephone-fill me-2"></i>
+                        Precisa de Ajuda Imediata?
+                    </h3>
+                    <p class="mb-4">Se você está passando por uma crise, não hesite em buscar ajuda profissional imediatamente.</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <button class="btn btn-emergency" onclick="callEmergency()">
+                            <i class="bi bi-telephone me-2"></i>
+                            CVV: 188
+                        </button>
+                        <button class="btn btn-emergency" onclick="findProfessional()">
+                            <i class="bi bi-search me-2"></i>
+                            Encontrar Psicólogo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Professional Help Section -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-6">
+                        <div class="support-card p-4 h-100">
+                            <h2 class="h4 fw-bold mb-3 text-primary">
+                                <i class="bi bi-person-check me-2"></i>
+                                Como Buscar Ajuda Profissional
+                            </h2>
+                            <p class="mb-4">
+                                Buscar ajuda de um profissional de saúde mental é um passo importante. Psicólogos e terapeutas especializados em questões de imagem corporal e gordofobia podem
+                                oferecer suporte personalizado e estratégias para lidar com esses desafios.
+                            </p>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span>Terapia individual especializada</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span>Plataformas online de psicologia</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span>Recomendações de amigos e familiares</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="searchProfessionals()">
+                                <i class="bi bi-search me-2"></i>
+                                Buscar Profissionais
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="support-card p-4 h-100">
+                            <h2 class="h4 fw-bold mb-3 text-primary">
+                                <i class="bi bi-people me-2"></i>
+                                Grupos de Apoio
+                            </h2>
+                            <p class="mb-4">
+                                Participar de grupos de apoio pode ser uma forma valiosa de compartilhar experiências e receber apoio de outras pessoas que enfrentam desafios semelhantes. Esses
+                                grupos oferecem um ambiente seguro e acolhedor.
+                            </p>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-chat-dots-fill text-info me-2"></i>
+                                <span>Grupos online e presenciais</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-shield-check text-info me-2"></i>
+                                <span>Ambiente seguro e acolhedor</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <i class="bi bi-heart-fill text-info me-2"></i>
+                                <span>Compartilhamento de experiências</span>
+                            </div>
+                            <button class="btn btn-info" onclick="findSupportGroups()">
+                                <i class="bi bi-people me-2"></i>
+                                Encontrar Grupos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mental Health Tips -->
+                <div class="mb-5">
+                    <h2 class="h4 fw-bold mb-4 text-primary">
+                        <i class="bi bi-lightbulb me-2"></i>
+                        Dicas para Fortalecer a Saúde Mental
+                    </h2>
+                    
+                    <div class="tip-item">
+                        <div class="d-flex align-items-center">
+                            <div class="tip-icon">
+                                <i class="bi bi-heart text-primary fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h5 class="fw-bold mb-2">Pratique a autocompaixão</h5>
+                                <p class="mb-0">Seja gentil consigo mesmo e reconheça seu valor independentemente do seu peso.</p>
+                                <div class="form-check mt-2">
+                                    <input class="form-check-input" type="checkbox" id="tip1">
+                                    <label class="form-check-label text-muted" for="tip1">
+                                        Já pratico isso
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-item">
+                        <div class="d-flex align-items-center">
+                            <div class="tip-icon">
+                                <i class="bi bi-brain text-warning fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h5 class="fw-bold mb-2">Desafie pensamentos negativos</h5>
+                                <p class="mb-0">Questione crenças limitantes sobre seu corpo e substitua-as por afirmações positivas.</p>
+                                <div class="form-check mt-2">
+                                    <input class="form-check-input" type="checkbox" id="tip2">
+                                    <label class="form-check-label text-muted" for="tip2">
+                                        Já pratico isso
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-item">
+                        <div class="d-flex align-items-center">
+                            <div class="tip-icon">
+                                <i class="bi bi-activity text-success fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h5 class="fw-bold mb-2">Cuide do seu corpo</h5>
+                                <p class="mb-0">Priorize atividades que promovam seu bem-estar físico e emocional, como exercícios, alimentação saudável e descanso adequado.</p>
+                                <div class="form-check mt-2">
+                                    <input class="form-check-input" type="checkbox" id="tip3">
+                                    <label class="form-check-label text-muted" for="tip3">
+                                        Já pratico isso
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tip-item">
+                        <div class="d-flex align-items-center">
+                            <div class="tip-icon">
+                                <i class="bi bi-people text-info fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h5 class="fw-bold mb-2">Conecte-se com pessoas positivas</h5>
+                                <p class="mb-0">Cerque-se de amigos e familiares que o apoiam e o valorizam por quem você é.</p>
+                                <div class="form-check mt-2">
+                                    <input class="form-check-input" type="checkbox" id="tip4">
+                                    <label class="form-check-label text-muted" for="tip4">
+                                        Já pratico isso
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mood Tracker -->
+                <div class="progress-tracker mb-5">
+                    <h3 class="h5 fw-bold mb-3 text-center">
+                        <i class="bi bi-emoji-smile me-2"></i>
+                        Como você está se sentindo hoje?
+                    </h3>
+                    <div class="mood-tracker">
+                        <button class="mood-btn" onclick="selectMood(1)" data-mood="1" title="Muito triste">😢</button>
+                        <button class="mood-btn" onclick="selectMood(2)" data-mood="2" title="Triste">😔</button>
+                        <button class="mood-btn" onclick="selectMood(3)" data-mood="3" title="Neutro">😐</button>
+                        <button class="mood-btn" onclick="selectMood(4)" data-mood="4" title="Feliz">😊</button>
+                        <button class="mood-btn" onclick="selectMood(5)" data-mood="5" title="Muito feliz">😄</button>
+                    </div>
+                    <div class="text-center mt-3">
+                        <small class="text-muted">Acompanhe seu humor diariamente para identificar padrões</small>
+                    </div>
+                </div>
+
+                <!-- Resources Section -->
+                <div class="mb-5">
+                    <h2 class="h4 fw-bold mb-4 text-primary text-center">
+                        <i class="bi bi-book me-2"></i>
+                        Recursos Adicionais
+                    </h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="bi bi-journal-text text-primary fs-2"></i>
+                                </div>
+                                <h5 class="fw-bold mb-3">Diário de Gratidão</h5>
+                                <p class="text-muted mb-3">Pratique a gratidão diária para melhorar seu bem-estar mental.</p>
+                                <button class="btn btn-outline-primary btn-sm" onclick="startGratitudeJournal()">
+                                    <i class="bi bi-pencil me-1"></i>Começar
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="bi bi-headphones text-success fs-2"></i>
+                                </div>
+                                <h5 class="fw-bold mb-3">Meditação Guiada</h5>
+                                <p class="text-muted mb-3">Exercícios de mindfulness para reduzir ansiedade e estresse.</p>
+                                <button class="btn btn-outline-success btn-sm" onclick="startMeditation()">
+                                    <i class="bi bi-play me-1"></i>Iniciar
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="bi bi-chat-heart text-danger fs-2"></i>
+                                </div>
+                                <h5 class="fw-bold mb-3">Afirmações Positivas</h5>
+                                <p class="text-muted mb-3">Frases motivacionais para fortalecer sua autoestima.</p>
+                                <button class="btn btn-outline-danger btn-sm" onclick="showAffirmations()">
+                                    <i class="bi bi-heart me-1"></i>Ver Frases
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Affirmations Modal -->
+    <div class="modal fade" id="affirmationsModal" tabindex="-1" aria-labelledby="affirmationsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-primary" id="affirmationsModalLabel">
+                        <i class="bi bi-heart-fill me-2"></i>
+                        Afirmação do Dia
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-quote text-primary" style="font-size: 3rem;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-4" id="affirmationText">Eu sou valioso(a) exatamente como sou.</h4>
+                    <p class="text-muted">Repita esta afirmação sempre que precisar lembrar do seu valor.</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center">
+                    <button type="button" class="btn btn-primary" onclick="getNewAffirmation()">
+                        <i class="bi bi-arrow-clockwise me-2"></i>Nova Afirmação
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light py-5 mt-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-8">
+                    <div class="d-flex justify-content-center gap-4 mb-4">
+                        <a href="#" class="footer-social text-decoration-none">Facebook</a>
+                        <a href="#" class="footer-social text-decoration-none">Instagram</a>
+                        <a href="#" class="footer-social text-decoration-none">Twitter</a>
+                    </div>
+                    
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-facebook fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-instagram fs-4"></i>
+                        </a>
+                        <a href="#" class="footer-social">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                    </div>
+                    
+                    <p class="footer-social mb-0">© 2024 Corpo Livre. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script_personalizado.js"></script>
+</body>
+</html>
+
